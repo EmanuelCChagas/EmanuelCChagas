@@ -20,7 +20,7 @@ I design and ship high-reliability web platforms, data pipelines, and production
 | Project | Stack | What It Solves |
 | :--- | :--- | :--- |
 | **[mcp-sql-guard](https://github.com/EmanuelCChagas/mcp-sql-guard)** | `C#` · `.NET 8` · `MCP` | Security-hardened read-only SQL MCP server with a custom lexical token/AST query guard, automatic PII redaction, and SHA-256 tamper-evident JSONL audit logging. |
-| **[ark-ng](https://github.com/EmanuelCChagas/ark-ng)** | `Angular 22` · `TypeScript 6` · `MIT` | Pure MIT-licensed fork of PrimeNG `v21.1.10` (80+ standalone UI components, built-in token-customizable design system, and MCP server) ported to Angular 22. |
+| **[ark-ng](https://github.com/EmanuelCChagas/ark-ng)** | `Angular 22` · `TypeScript 6` · `MIT` | Pure MIT-licensed fork of PrimeNG `v21.1.10` with zero `@primeuix` dependencies — 80+ `<ark-*>` standalone UI components, built-in token design system, Tailwind plugin, migration CLI, MCP server, and [live interactive docs](https://emanuelcchagas.github.io/ark-ng/). |
 | **[pr-evidence-gate](https://github.com/EmanuelCChagas/pr-evidence-gate)** | `TypeScript` · `Node 22` · `Playwright` | Deterministic multi-agent pull-request review gate driven by `CODE.md` invariants and SHA-256 Playwright E2E evidence verification. |
 | **[xhr-harvester](https://github.com/EmanuelCChagas/xhr-harvester)** | `TypeScript` · `Python` · `HAR/CDP` | Automated XHR, Fetch, and GraphQL reverse-engineering engine with live HTTP delta-minimization and zero-dependency typed client codegen. |
 | **[agent-vault-mcp](https://github.com/EmanuelCChagas/agent-vault-mcp)** | `Python` · `SQLite FTS5` · `MCP` | Coding-agent JSONL memory harvester with importance gatekeeping and a diacritic-insensitive Obsidian MCP search server. |
